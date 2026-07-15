@@ -41,6 +41,19 @@ This project is an interactive **Power BI dashboard** developed to analyze **ret
 
 ---
 
+🎯 Skills Demonstrated
+
+- Power BI Dashboard Development
+- Data Visualization
+- Business Intelligence
+- Data Modeling
+- Power Query (ETL)
+- DAX Measures & Calculated Columns
+- Time Intelligence Functions
+- KPI Design
+- Interactive Reporting
+- Data Analysis
+
 ## 📊 Key Insights
 
 - MTD Sales increased by **6.5%**
@@ -67,10 +80,6 @@ This project is an interactive **Power BI dashboard** developed to analyze **ret
 - Dashboard Screenshots
 - DAX Measures
 
----
 
-## 👩‍💻 Author
 
-**Rishitha Tadi**
 
-⭐ *If you found this project helpful, consider giving it a Star!*
