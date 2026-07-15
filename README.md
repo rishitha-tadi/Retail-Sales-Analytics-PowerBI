@@ -27,21 +27,21 @@ This project is an interactive **Power BI dashboard** developed to analyze **ret
 
 ### Time Intelligence Dashboard
 - MTD, QTD & YTD Sales Analysis
-- Previous Period & SPLY Comparison
+- Previous Period & Same Period Last Year (SPLY) Comparison
 - Sales Growth Insights
 
 ---
 
 ## 🛠 Tools & Technologies
 
-- Power BI
-- DAX
+- Microsoft Power BI
+- DAX (Data Analysis Expressions)
 - Power Query
 - Microsoft Excel
 
 ---
 
-🎯 Skills Demonstrated
+## 🎯 Skills Demonstrated
 
 - Power BI Dashboard Development
 - Data Visualization
@@ -54,13 +54,15 @@ This project is an interactive **Power BI dashboard** developed to analyze **ret
 - Interactive Reporting
 - Data Analysis
 
+---
+
 ## 📊 Key Insights
 
-- MTD Sales increased by **6.5%**
-- QTD Sales increased by **5.5%**
-- YTD Sales are **2.6% below the benchmark**
-- Repeat customers contribute significantly to revenue.
-- Product analysis highlights top-performing categories and products.
+- 📈 MTD Sales increased by **6.5%**
+- 📈 QTD Sales increased by **5.5%**
+- 📉 YTD Sales are **2.6% below the benchmark**
+- 👥 Repeat customers contribute significantly to revenue.
+- 📦 Product analysis highlights top-performing categories and products.
 
 ---
 
@@ -75,10 +77,12 @@ This project is an interactive **Power BI dashboard** developed to analyze **ret
 
 ## 📂 Project Assets
 
-- Power BI Dashboard (.pbix)
-- Retail Sales Dataset
-- Dashboard Screenshots
-- DAX Measures
+- 📁 Power BI Dashboard (.pbix)
+- 📄 Retail Sales Dataset
+- 📷 Dashboard Screenshots
+- 📑 DAX Measures
+
+
 
 
 
